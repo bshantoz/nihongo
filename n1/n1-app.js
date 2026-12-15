@@ -481,6 +481,20 @@
       p.contoh.forEach(function(c){
         html += "<div class=\"n1-pola-contoh\"><span class=\"jp\">" + c.jp + "</span><span class=\"romaji\">" + c.romaji + "</span><span class=\"id\">" + c.id + "</span></div>";
       });
+      if(p.rumus){
+        html += "<details class=\"n1-pola-rumus\" style=\"margin-top:12px;border:1px solid rgba(128,128,128,.35);border-radius:12px;overflow:hidden\">";
+        html += "<summary style=\"cursor:pointer;padding:12px 14px;font-weight:700;list-style:none\">Rumus &amp; bentuk kalimat <span style=\"float:right;opacity:.6\">+</span></summary>";
+        html += "<div style=\"padding:0 14px 14px\">";
+        html += "<div style=\"background:rgba(240,163,94,.14);border:1px solid rgba(240,163,94,.45);border-radius:10px;padding:10px 12px;line-height:1.7;white-space:pre-line\">" + p.rumus + "</div>";
+        if(p.kalimat){
+          [["positif","POSITIF","rgba(46,160,90,.18)"],["negatif","NEGATIF","rgba(220,70,70,.16)"],["tanya","TANYA","rgba(70,120,230,.18)"]].forEach(function(k){
+            var c = p.kalimat[k[0]];
+            if(!c) return;
+            html += "<div class=\"n1-pola-contoh\"><span style=\"display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:99px;background:" + k[2] + ";margin-bottom:6px\">" + k[1] + "</span><span class=\"jp\">" + c.jp + "</span><span class=\"romaji\">" + c.romaji + "</span><span class=\"id\">" + c.id + "</span></div>";
+          });
+        }
+        html += "</div></details>";
+      }
       html += "</div>";
     });
     babContentEl.innerHTML = html;
