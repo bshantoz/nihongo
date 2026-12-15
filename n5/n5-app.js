@@ -457,17 +457,18 @@
   var babTabsEl = document.getElementById("babTabs");
   var babContentEl = document.getElementById("babContent");
 
+  var babSel = document.createElement("select");
+  babSel.className = "n5-bab-select";
+  babSel.setAttribute("aria-label", "Pilih bab gramatika");
+  babSel.style.cssText = "width:100%;max-width:100%;padding:12px 14px;border-radius:12px;font:inherit;font-weight:700;background:transparent;color:inherit;border:1px solid rgba(128,128,128,.45);margin-bottom:14px";
   GRAMMAR.forEach(function(bab, idx){
-    var btn = document.createElement("button");
-    btn.className = "n5-bab-tab" + (idx === 0 ? " active" : "");
-    btn.textContent = "Bab " + bab.bab + ": " + bab.judul;
-    btn.addEventListener("click", function(){
-      document.querySelectorAll("#n5app .n5-bab-tab").forEach(function(b){ b.classList.remove("active"); });
-      btn.classList.add("active");
-      renderBab(idx);
-    });
-    babTabsEl.appendChild(btn);
+    var opt = document.createElement("option");
+    opt.value = idx;
+    opt.textContent = "Bab " + bab.bab + ": " + bab.judul;
+    babSel.appendChild(opt);
   });
+  babSel.addEventListener("change", function(){ renderBab(parseInt(babSel.value, 10)); });
+  babTabsEl.appendChild(babSel);
 
   function renderBab(idx){
     var bab = GRAMMAR[idx];
