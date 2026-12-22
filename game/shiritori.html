@@ -93,7 +93,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--font-body)}
 (function(){
 'use strict';
 var ROMA={a:'あ',i:'い',u:'う',e:'え',o:'お',ka:'か',ki:'き',ku:'く',ke:'け',ko:'こ',sa:'さ',shi:'し',si:'し',su:'す',se:'せ',so:'そ',ta:'た',chi:'ち',ti:'ち',tsu:'つ',tu:'つ',te:'て',to:'と',na:'な',ni:'に',nu:'ぬ',ne:'ね',no:'の',ha:'は',hi:'ひ',fu:'ふ',hu:'ふ',he:'へ',ho:'ほ',ma:'ま',mi:'み',mu:'む',me:'め',mo:'も',ya:'や',yu:'ゆ',yo:'よ',ra:'ら',ri:'り',ru:'る',re:'れ',ro:'ろ',wa:'わ',wo:'を',ga:'が',gi:'ぎ',gu:'ぐ',ge:'げ',go:'ご',za:'ざ',ji:'じ',zi:'じ',zu:'ず',ze:'ぜ',zo:'ぞ',da:'だ',di:'ぢ',du:'づ',de:'で',do:'ど',ba:'ば',bi:'び',bu:'ぶ',be:'べ',bo:'ぼ',pa:'ぱ',pi:'ぴ',pu:'ぷ',pe:'ぺ',po:'ぽ',kya:'きゃ',kyu:'きゅ',kyo:'きょ',sha:'しゃ',shu:'しゅ',sho:'しょ',sya:'しゃ',syu:'しゅ',syo:'しょ',cha:'ちゃ',chu:'ちゅ',cho:'ちょ',tya:'ちゃ',tyu:'ちゅ',tyo:'ちょ',ja:'じゃ',ju:'じゅ',jo:'じょ',jya:'じゃ',jyu:'じゅ',jyo:'じょ',nya:'にゃ',nyu:'にゅ',nyo:'にょ',hya:'ひゃ',hyu:'ひゅ',hyo:'ひょ',mya:'みゃ',myu:'みゅ',myo:'みょ',rya:'りゃ',ryu:'りゅ',ryo:'りょ',gya:'ぎゃ',gyu:'ぎゅ',gyo:'ぎょ',bya:'びゃ',byu:'びゅ',byo:'びょ',pya:'ぴゃ',pyu:'ぴゅ',pyo:'ぴょ'};
-function toKana(s){s=(s||'').toLowerCase().trim();if(/[぀-ヿ]/.test(s))return s.replace(/[\s・]/g,'');var out='',i=0;while(i<s.length){var ch=s[i];
+function toKana(s){s=(s||'').toLowerCase().trim();if(/[぀-ヿ]/.test(s))return s.replace(/[\s・]/g,'').replace(/[ァ-ヶ]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0x60)});var out='',i=0;while(i<s.length){var ch=s[i];
   if(ch==='-'){out+='ー';i++;continue}
   if(ch==='n'&&(i+1>=s.length||'aeiouy'.indexOf(s[i+1])<0)){out+='ん';i++;continue}
   if(i+1<s.length&&ch===s[i+1]&&'bcdfghjkmprstvwz'.indexOf(ch)>=0){out+='っ';i++;continue}
@@ -116,8 +116,10 @@ function buildPool(){
   if(window.N1_KOTOBA)src=src.concat(window.N1_KOTOBA);
   if(!src.length)FALLBACK.forEach(function(w){src.push({kana:w[0],romaji:w[1],arti:w[2]})});
   var seen={};
-  src.forEach(function(w){if(!w||!w.kana||seen[w.kana])return;seen[w.kana]=1;
-    var e={kana:w.kana,romaji:w.romaji||'',arti:w.arti||'',kanji:w.kanji||''};
+  src.forEach(function(w){if(!w||!w.kana)return;
+    var k=w.kana.replace(/[ァ-ヶ]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0x60)});
+    if(seen[k])return;seen[k]=1;
+    var e={kana:k,disp:w.kana,romaji:w.romaji||'',arti:w.arti||'',kanji:w.kanji||''};
     pool.push(e);byKana[e.kana]=e;if(e.romaji)byRomaji[e.romaji.toLowerCase()]=e});
 }
 function lastKana(k){
@@ -131,11 +133,11 @@ function say(t,cls){var m=$('msg');m.textContent=t||'';m.className='msg'+(cls?' 
 function render(){
   $('stChain').textContent=chain.length;
   var box=$('chain');box.innerHTML=chain.map(function(w,i){
-    return '<div class="wd '+(w.cpu?'cpu':'me')+(i===chain.length-1?' last':'')+'"><b>'+w.kana+'</b><small>'+(w.cpu?'🐱 ':'')+(w.romaji||'')+(w.arti?' · '+w.arti:'')+'</small></div>'}).join('');
+    return '<div class="wd '+(w.cpu?'cpu':'me')+(i===chain.length-1?' last':'')+'"><b>'+(w.disp||w.kana)+'</b><small>'+(w.cpu?'🐱 ':'')+(w.romaji||'')+(w.arti?' · '+w.arti:'')+'</small></div>'}).join('');
   if(!over)$('banner').innerHTML='Kata berikutnya mulai dari <b>「'+required+'」</b>';
 }
 function play(w,cpu){
-  used[w.kana]=1;chain.push({kana:w.kana,romaji:w.romaji,arti:w.arti,cpu:cpu});
+  used[w.kana]=1;chain.push({kana:w.kana,disp:w.disp,romaji:w.romaji,arti:w.arti,cpu:cpu});
   required=lastKana(w.kana);render();
 }
 function end(win,why){
@@ -178,8 +180,8 @@ function hint(){
   if(!cand.length){say('Tidak ada kata sah berawalan 「'+required+'」 yang belum dipakai di bank kata.','bad');return}
   hints--;
   var w=cand[(Math.random()*cand.length)|0];
-  $('inp').value=w.kana;
-  say('Petunjuk: '+w.kana+(w.romaji?' ('+w.romaji+')':'')+(w.arti?' · '+w.arti:'')+' — tinggal tekan Kirim. Sisa petunjuk: '+hints,'ok');
+  $('inp').value=w.disp||w.kana;
+  say('Petunjuk: '+(w.disp||w.kana)+(w.romaji?' ('+w.romaji+')':'')+(w.arti?' · '+w.arti:'')+' — tinggal tekan Kirim. Sisa petunjuk: '+hints,'ok');
   updHint();$('inp').focus();
 }
 function start(){
