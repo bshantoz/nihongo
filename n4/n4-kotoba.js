@@ -15,7 +15,6 @@ window.N4_KOTOBA = [
   {kat:"Kata Kerja", kanji:"歌う", kana:"うたう", romaji:"utau", arti:"bernyanyi", contohJp:"カラオケで歌を歌いました。", contohRomaji:"Karaoke de uta o utaimashita.", contohId:"Saya bernyanyi di karaoke."},
   {kat:"Kata Kerja", kanji:"生まれる", kana:"うまれる", romaji:"umareru", arti:"lahir", contohJp:"娘は去年生まれました。", contohRomaji:"Musume wa kyonen umaremashita.", contohId:"Anak perempuan saya lahir tahun lalu."},
   {kat:"Kata Kerja", kanji:"売る", kana:"うる", romaji:"uru", arti:"menjual", contohJp:"この店は野菜を売っています。", contohRomaji:"Kono mise wa yasai o utte imasu.", contohId:"Toko ini menjual sayuran."},
-  {kat:"Kata Kerja", kanji:"起きる", kana:"おきる", romaji:"okiru", arti:"bangun", contohJp:"毎朝6時に起きます。", contohRomaji:"Maiasa rokuji ni okimasu.", contohId:"Setiap pagi saya bangun jam 6."},
   {kat:"Kata Kerja", kanji:"送る", kana:"おくる", romaji:"okuru", arti:"mengirim, mengantar", contohJp:"友達にメールを送りました。", contohRomaji:"Tomodachi ni meeru o okurimashita.", contohId:"Saya mengirim email ke teman."},
   {kat:"Kata Kerja", kanji:"怒る", kana:"おこる", romaji:"okoru", arti:"marah", contohJp:"先生が怒っています。", contohRomaji:"Sensei ga okotte imasu.", contohId:"Guru sedang marah."},
   {kat:"Kata Kerja", kanji:"教える", kana:"おしえる", romaji:"oshieru", arti:"mengajar, memberi tahu", contohJp:"道を教えてください。", contohRomaji:"Michi o oshiete kudasai.", contohId:"Tolong beri tahu jalannya."},
@@ -48,8 +47,9 @@ window.N4_KOTOBA = [
   {kat:"Kata Kerja", kanji:"直す", kana:"なおす", romaji:"naosu", arti:"memperbaiki", contohJp:"自転車を直しました。", contohRomaji:"Jitensha o naoshimashita.", contohId:"Saya sudah memperbaiki sepeda."},
   {kat:"Kata Kerja", kanji:"鳴く", kana:"なく", romaji:"naku", arti:"berkicau, bersuara (hewan)", contohJp:"鳥が鳴いています。", contohRomaji:"Tori ga naite imasu.", contohId:"Burung sedang berkicau."},
   {kat:"Kata Kerja", kanji:"間に合う", kana:"まにあう", romaji:"maniau", arti:"tepat waktu, keburu", contohJp:"電車に間に合いました。", contohRomaji:"Densha ni maniaimashita.", contohId:"Saya keburu naik kereta."},
+  {kat:"Kata Kerja", kanji:"拾う", kana:"ひろう", romaji:"hirou", arti:"memungut; mengambil (yang jatuh)", contohJp:"道で財布を拾いました。", contohRomaji:"Michi de saifu o hiroimashita.", contohId:"Saya memungut dompet di jalan."},
 
-  // ---------------- KATA SIFAT -i ----------------
+  // ---------------- KATA SIFAT -I ----------------
   {kat:"Kata Sifat -i", kanji:"甘い", kana:"あまい", romaji:"amai", arti:"manis", contohJp:"このケーキは甘いです。", contohRomaji:"Kono keeki wa amai desu.", contohId:"Kue ini manis."},
   {kat:"Kata Sifat -i", kanji:"危ない", kana:"あぶない", romaji:"abunai", arti:"berbahaya", contohJp:"ここは危ないですよ。", contohRomaji:"Koko wa abunai desu yo.", contohId:"Di sini berbahaya lho."},
   {kat:"Kata Sifat -i", kanji:"忙しい", kana:"いそがしい", romaji:"isogashii", arti:"sibuk", contohJp:"今週はとても忙しいです。", contohRomaji:"Konshuu wa totemo isogashii desu.", contohId:"Minggu ini sangat sibuk."},
@@ -71,13 +71,12 @@ window.N4_KOTOBA = [
   {kat:"Kata Sifat -i", kanji:"太い", kana:"ふとい", romaji:"futoi", arti:"gemuk, tebal (batang)", contohJp:"この木は太いです。", contohRomaji:"Kono ki wa futoi desu.", contohId:"Pohon ini besar/tebal."},
   {kat:"Kata Sifat -i", kanji:"珍しい", kana:"めずらしい", romaji:"mezurashii", arti:"langka, jarang", contohJp:"これは珍しい花です。", contohRomaji:"Kore wa mezurashii hana desu.", contohId:"Ini bunga yang langka."},
 
-  // ---------------- KATA SIFAT -na ----------------
+  // ---------------- KATA SIFAT -NA ----------------
   {kat:"Kata Sifat -na", kanji:"上手", kana:"じょうず", romaji:"jouzu", arti:"pandai, mahir", contohJp:"彼はピアノが上手です。", contohRomaji:"Kare wa piano ga jouzu desu.", contohId:"Dia mahir bermain piano."},
   {kat:"Kata Sifat -na", kanji:"下手", kana:"へた", romaji:"heta", arti:"tidak mahir", contohJp:"私は料理が下手です。", contohRomaji:"Watashi wa ryouri ga heta desu.", contohId:"Saya tidak mahir memasak."},
   {kat:"Kata Sifat -na", kanji:"元気", kana:"げんき", romaji:"genki", arti:"sehat, bersemangat", contohJp:"祖母はとても元気です。", contohRomaji:"Sobo wa totemo genki desu.", contohId:"Nenek saya sangat sehat."},
   {kat:"Kata Sifat -na", kanji:"親切", kana:"しんせつ", romaji:"shinsetsu", arti:"baik hati, ramah", contohJp:"彼女はとても親切です。", contohRomaji:"Kanojo wa totemo shinsetsu desu.", contohId:"Dia sangat baik hati."},
   {kat:"Kata Sifat -na", kanji:"大切", kana:"たいせつ", romaji:"taisetsu", arti:"penting, berharga", contohJp:"家族が一番大切です。", contohRomaji:"Kazoku ga ichiban taisetsu desu.", contohId:"Keluarga adalah yang paling penting."},
-  {kat:"Kata Sifat -na", kanji:"便利", kana:"べんり", romaji:"benri", arti:"praktis, berguna", contohJp:"このアプリは便利です。", contohRomaji:"Kono apuri wa benri desu.", contohId:"Aplikasi ini praktis."},
   {kat:"Kata Sifat -na", kanji:"不便", kana:"ふべん", romaji:"fuben", arti:"tidak praktis, merepotkan", contohJp:"ここは交通が不便です。", contohRomaji:"Koko wa koutsuu ga fuben desu.", contohId:"Di sini transportasinya merepotkan."},
   {kat:"Kata Sifat -na", kanji:"複雑", kana:"ふくざつ", romaji:"fukuzatsu", arti:"rumit", contohJp:"この問題は複雑です。", contohRomaji:"Kono mondai wa fukuzatsu desu.", contohId:"Masalah ini rumit."},
   {kat:"Kata Sifat -na", kanji:"簡単", kana:"かんたん", romaji:"kantan", arti:"mudah, sederhana", contohJp:"この料理は簡単です。", contohRomaji:"Kono ryouri wa kantan desu.", contohId:"Masakan ini mudah."},
@@ -87,10 +86,10 @@ window.N4_KOTOBA = [
   {kat:"Kata Sifat -na", kanji:"必要", kana:"ひつよう", romaji:"hitsuyou", arti:"perlu", contohJp:"パスポートが必要です。", contohRomaji:"Pasupooto ga hitsuyou desu.", contohId:"Paspor itu perlu."},
   {kat:"Kata Sifat -na", kanji:"色々", kana:"いろいろ", romaji:"iroiro", arti:"bermacam-macam", contohJp:"色々な国から来ました。", contohRomaji:"Iroiro na kuni kara kimashita.", contohId:"Berasal dari berbagai negara."},
   {kat:"Kata Sifat -na", kanji:"大変", kana:"たいへん", romaji:"taihen", arti:"berat, susah", contohJp:"引っ越しは大変でした。", contohRomaji:"Hikkoshi wa taihen deshita.", contohId:"Pindahan rumah itu berat."},
+  {kat:"Kata Sifat -na", kanji:"丁寧", kana:"ていねい", romaji:"teinei", arti:"sopan; teliti dan rapi", contohJp:"店員はとても丁寧でした。", contohRomaji:"Ten'in wa totemo teinei deshita.", contohId:"Pelayan tokonya sangat sopan."},
 
   // ---------------- KEHIDUPAN SEHARI-HARI ----------------
   {kat:"Kehidupan Sehari-hari", kanji:"財布", kana:"さいふ", romaji:"saifu", arti:"dompet", contohJp:"財布を忘れました。", contohRomaji:"Saifu o wasuremashita.", contohId:"Saya lupa membawa dompet."},
-  {kat:"Kehidupan Sehari-hari", kanji:"傘", kana:"かさ", romaji:"kasa", arti:"payung", contohJp:"傘を持っていますか。", contohRomaji:"Kasa o motte imasu ka.", contohId:"Apa kamu membawa payung?"},
   {kat:"Kehidupan Sehari-hari", kanji:"鏡", kana:"かがみ", romaji:"kagami", arti:"cermin", contohJp:"鏡を見ながら化粧します。", contohRomaji:"Kagami o minagara keshou shimasu.", contohId:"Saya bersolek sambil melihat cermin."},
   {kat:"Kehidupan Sehari-hari", kanji:"石鹸", kana:"せっけん", romaji:"sekken", arti:"sabun", contohJp:"石鹸で手を洗います。", contohRomaji:"Sekken de te o araimasu.", contohId:"Saya cuci tangan dengan sabun."},
   {kat:"Kehidupan Sehari-hari", kanji:"布団", kana:"ふとん", romaji:"futon", arti:"kasur lipat/futon", contohJp:"布団をたたみます。", contohRomaji:"Futon o tatamimasu.", contohId:"Saya melipat futon."},
@@ -107,6 +106,7 @@ window.N4_KOTOBA = [
   {kat:"Kehidupan Sehari-hari", kanji:"習慣", kana:"しゅうかん", romaji:"shuukan", arti:"kebiasaan", contohJp:"早起きは私の習慣です。", contohRomaji:"Hayaoki wa watashi no shuukan desu.", contohId:"Bangun pagi adalah kebiasaan saya."},
   {kat:"Kehidupan Sehari-hari", kanji:"経験", kana:"けいけん", romaji:"keiken", arti:"pengalaman", contohJp:"日本で働いた経験があります。", contohRomaji:"Nihon de hataraita keiken ga arimasu.", contohId:"Saya punya pengalaman bekerja di Jepang."},
   {kat:"Kehidupan Sehari-hari", kanji:"性格", kana:"せいかく", romaji:"seikaku", arti:"sifat, karakter", contohJp:"彼女は明るい性格です。", contohRomaji:"Kanojo wa akarui seikaku desu.", contohId:"Dia berkarakter ceria."},
+  {kat:"Kehidupan Sehari-hari", kanji:"美容院", kana:"びよういん", romaji:"biyouin", arti:"salon kecantikan; tempat potong rambut", contohJp:"明日、美容院で髪を切ります。", contohRomaji:"Ashita, biyouin de kami o kirimasu.", contohId:"Besok saya potong rambut di salon."},
 
   // ---------------- KELUARGA & ORANG ----------------
   {kat:"Keluarga & Orang", kanji:"両親", kana:"りょうしん", romaji:"ryoushin", arti:"orang tua", contohJp:"両親は田舎に住んでいます。", contohRomaji:"Ryoushin wa inaka ni sunde imasu.", contohId:"Orang tua saya tinggal di kampung."},
@@ -168,5 +168,5 @@ window.N4_KOTOBA = [
   {kat:"Kata Serapan & Lainnya", kanji:"スーツケース", kana:"スーツケース", romaji:"suutsukeesu", arti:"koper", contohJp:"スーツケースに荷物を入れます。", contohRomaji:"Suutsukeesu ni nimotsu o iremasu.", contohId:"Saya memasukkan barang ke koper."},
   {kat:"Kata Serapan & Lainnya", kanji:"パスポート", kana:"パスポート", romaji:"pasupooto", arti:"paspor", contohJp:"パスポートを見せてください。", contohRomaji:"Pasupooto o misete kudasai.", contohId:"Tolong tunjukkan paspornya."},
   {kat:"Kata Serapan & Lainnya", kanji:"サービス", kana:"サービス", romaji:"saabisu", arti:"layanan", contohJp:"このホテルはサービスがいいです。", contohRomaji:"Kono hoteru wa saabisu ga ii desu.", contohId:"Layanan hotel ini bagus."},
-  {kat:"Kata Serapan & Lainnya", kanji:"インタビュー", kana:"インタビュー", romaji:"intabyuu", arti:"wawancara", contohJp:"有名人にインタビューしました。", contohRomaji:"Yuumeijin ni intabyuu shimashita.", contohId:"Saya mewawancarai orang terkenal."}
+  {kat:"Kata Serapan & Lainnya", kanji:"インタビュー", kana:"インタビュー", romaji:"intabyuu", arti:"wawancara", contohJp:"有名人にインタビューしました。", contohRomaji:"Yuumeijin ni intabyuu shimashita.", contohId:"Saya mewawancarai orang terkenal."},
 ];

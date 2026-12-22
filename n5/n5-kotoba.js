@@ -34,7 +34,7 @@ window.N5_KOTOBA = [
   {kat:"Kata Kerja", kanji:"分かる", kana:"わかる", romaji:"wakaru", arti:"mengerti", contohJp:"質問が分かりません。", contohRomaji:"Shitsumon ga wakarimasen.", contohId:"Saya tidak mengerti pertanyaannya."},
   {kat:"Kata Kerja", kanji:"知る", kana:"しる", romaji:"shiru", arti:"tahu, kenal", contohJp:"彼を知っています。", contohRomaji:"Kare o shitte imasu.", contohId:"Saya kenal dia."},
 
-  // ---------------- KATA SIFAT -i ----------------
+  // ---------------- KATA SIFAT -I ----------------
   {kat:"Kata Sifat -i", kanji:"大きい", kana:"おおきい", romaji:"ookii", arti:"besar", contohJp:"この家は大きいです。", contohRomaji:"Kono ie wa ookii desu.", contohId:"Rumah ini besar."},
   {kat:"Kata Sifat -i", kanji:"小さい", kana:"ちいさい", romaji:"chiisai", arti:"kecil", contohJp:"犬は小さいです。", contohRomaji:"Inu wa chiisai desu.", contohId:"Anjingnya kecil."},
   {kat:"Kata Sifat -i", kanji:"新しい", kana:"あたらしい", romaji:"atarashii", arti:"baru", contohJp:"新しい車を買いました。", contohRomaji:"Atarashii kuruma o kaimashita.", contohId:"Saya membeli mobil baru."},
@@ -57,7 +57,7 @@ window.N5_KOTOBA = [
   {kat:"Kata Sifat -i", kanji:"多い", kana:"おおい", romaji:"ooi", arti:"banyak", contohJp:"学生が多いです。", contohRomaji:"Gakusei ga ooi desu.", contohId:"Muridnya banyak."},
   {kat:"Kata Sifat -i", kanji:"少ない", kana:"すくない", romaji:"sukunai", arti:"sedikit", contohJp:"時間が少ないです。", contohRomaji:"Jikan ga sukunai desu.", contohId:"Waktunya sedikit."},
 
-  // ---------------- KATA SIFAT -na ----------------
+  // ---------------- KATA SIFAT -NA ----------------
   {kat:"Kata Sifat -na", kanji:"きれい", kana:"きれい", romaji:"kirei", arti:"cantik, bersih", contohJp:"この公園はきれいです。", contohRomaji:"Kono kouen wa kirei desu.", contohId:"Taman ini bersih/indah."},
   {kat:"Kata Sifat -na", kanji:"静か", kana:"しずか", romaji:"shizuka", arti:"tenang", contohJp:"図書館は静かです。", contohRomaji:"Toshokan wa shizuka desu.", contohId:"Perpustakaan itu tenang."},
   {kat:"Kata Sifat -na", kanji:"にぎやか", kana:"にぎやか", romaji:"nigiyaka", arti:"ramai", contohJp:"この町はにぎやかです。", contohRomaji:"Kono machi wa nigiyaka desu.", contohId:"Kota ini ramai."},
@@ -140,5 +140,5 @@ window.N5_KOTOBA = [
   {kat:"Kata Keterangan & Lainnya", kanji:"あまり", kana:"あまり", romaji:"amari", arti:"tidak terlalu (dgn negatif)", contohJp:"あまり食べません。", contohRomaji:"Amari tabemasen.", contohId:"Saya tidak terlalu banyak makan."},
   {kat:"Kata Keterangan & Lainnya", kanji:"全然", kana:"ぜんぜん", romaji:"zenzen", arti:"sama sekali tidak", contohJp:"全然分かりません。", contohRomaji:"Zenzen wakarimasen.", contohId:"Saya sama sekali tidak mengerti."},
   {kat:"Kata Keterangan & Lainnya", kanji:"もう", kana:"もう", romaji:"mou", arti:"sudah", contohJp:"もう食べました。", contohRomaji:"Mou tabemashita.", contohId:"Saya sudah makan."},
-  {kat:"Kata Keterangan & Lainnya", kanji:"まだ", kana:"まだ", romaji:"mada", arti:"masih, belum", contohJp:"まだ食べていません。", contohRomaji:"Mada tabete imasen.", contohId:"Saya belum makan."}
+  {kat:"Kata Keterangan & Lainnya", kanji:"まだ", kana:"まだ", romaji:"mada", arti:"masih, belum", contohJp:"まだ食べていません。", contohRomaji:"Mada tabete imasen.", contohId:"Saya belum makan."},
 ];
